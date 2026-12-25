@@ -88,15 +88,40 @@ export const recaps: readonly { semester: string; events: readonly Recap[] }[] =
     semester: "Fall 2026",
     events: [
       {
+        date: "Dec 2",
+        title: "Hackathon's hardest problem and floating point precision",
+        summary: "Medium section, meeting 6.",
+        slides: { href: "/slides/fall-2026-medium-6-hackathons-hardest-problem.pdf", pages: 45, size: "13.7 MB" },
+      },
+      {
+        date: "Dec 2",
+        title: "System Design 101",
+        summary: "System design section.",
+        slides: { href: "/slides/fall-2026-system-design-101-dec-2.pdf", pages: 38, size: "0.5 MB" },
+      },
+      {
         date: "Nov 22",
         title: "Code-A-Thon",
         summary: "A coding competition on HackerRank with beginner and advanced tracks, held in PSF 173.",
+      },
+      {
+        date: "Nov 18",
+        title: "Pascal's triangle",
+        summary: "Easy section, meeting 5.",
+        slides: { href: "/slides/fall-2026-easy-pascals-triangle.pdf", pages: 20, size: "4.5 MB" },
       },
       { date: "Nov 1 to 7", title: "Mock Interview Week", summary: "Officers ran technical mock interviews over Zoom." },
       {
         date: "Nov 4",
         title: "AI Inference and Post-Training Workshop",
         summary: "With the AI Society. How trained models get deployed and optimized, with a hands-on inference activity.",
+        slides: { href: "/slides/fall-2026-inference-101.pdf", pages: 31, size: "3.5 MB" },
+      },
+      {
+        date: "Nov 4",
+        title: "Two pointers",
+        summary: "Easy section.",
+        slides: { href: "/slides/fall-2026-easy-two-pointers.pdf", pages: 21, size: "4.7 MB" },
       },
       {
         date: "Oct 28",
