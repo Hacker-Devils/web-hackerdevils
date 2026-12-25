@@ -102,7 +102,7 @@ export const recaps: readonly { semester: string; events: readonly Recap[] }[] =
       {
         date: "Nov 22",
         title: "Code-A-Thon",
-        summary: "A coding competition on HackerRank, in person, with beginner and advanced tracks.",
+        summary: "A coding competition on HackerRank with beginner and advanced tracks, held in PSF 173.",
       },
       {
         date: "Nov 18",
