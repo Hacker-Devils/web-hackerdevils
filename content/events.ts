@@ -110,6 +110,11 @@ export const recaps: readonly { semester: string; events: readonly Recap[] }[] =
         summary: "Easy section, meeting 5.",
         slides: { href: "/slides/fall-2026-easy-pascals-triangle.pdf", pages: 20, size: "4.5 MB" },
       },
+      {
+        date: "Nov 18",
+        title: "System design",
+        summary: "System design section, held alongside the Easy section.",
+      },
       { date: "Nov 1 to 7", title: "Mock Interview Week", summary: "Officers ran technical mock interviews over Zoom." },
       {
         date: "Nov 4",
@@ -148,6 +153,7 @@ export const recaps: readonly { semester: string; events: readonly Recap[] }[] =
         slides: { href: "/slides/fall-2026-medium-2-time-complexity.pdf", pages: 78, size: "8.0 MB" },
       },
       { date: "Oct 7", title: "System Design 101, Part 1", summary: "The basics of system design, with worked examples." },
+      { date: "Oct 7", title: "Easy section", summary: "Beginner-friendly LeetCode, solved together alongside system design." },
       {
         date: "Sep 30",
         title: "Greedy algorithms",
@@ -167,6 +173,7 @@ export const recaps: readonly { semester: string; events: readonly Recap[] }[] =
   {
     semester: "Spring 2026",
     events: [
+      { date: "Apr 22", title: "Last meeting", summary: "The final meeting of the semester." },
       { date: "Apr 15", title: "Mock Online Assessment", summary: "With Women in Computer Science. A timed assessment with coding and multiple choice questions." },
       {
         date: "Apr 11",
@@ -174,19 +181,30 @@ export const recaps: readonly { semester: string; events: readonly Recap[] }[] =
         summary: "A timed contest with easy and medium problems. The archive is still open.",
         link: { href: "https://www.hackerrank.com/hkd-april-codathon", label: "Contest archive" },
       },
+      { date: "Apr 8", title: "Easy section", summary: "Easy section, meeting 10." },
+      { date: "Apr 8", title: "Medium section", summary: "Medium section, meeting 6." },
+      { date: "Apr 1", title: "Depth-first search", summary: "Easy section, meeting 9." },
       {
         date: "Mar 25",
         title: "Intro to dynamic programming",
         summary: "Medium section, meeting 5.",
         slides: { href: "/slides/spring-2026-medium-5-dynamic-programming.pdf", pages: 62, size: "2.6 MB" },
       },
+      { date: "Mar 25", title: "Easy section", summary: "Easy section, meeting 8." },
       { date: "Mar 21", title: "Mock interviews", summary: "30-minute online technical interviews." },
+      { date: "Mar 18", title: "Stacks", summary: "Easy section, meeting 7." },
+      { date: "Mar 4", title: "Medium section", summary: "Medium section, meeting 4." },
+      { date: "Feb 25", title: "Easy section", summary: "Easy section, meeting 6." },
+      { date: "Feb 25", title: "Medium section", summary: "Medium section, meeting 3." },
+      { date: "Feb 18", title: "Easy section", summary: "Easy section, meeting 5." },
       {
         date: "Feb 11",
         title: "Greedy algorithms",
         summary: "Medium section, meeting 2.",
         slides: { href: "/slides/spring-2026-medium-2-greedy-algorithms.pdf", pages: 117, size: "9.0 MB" },
       },
+      { date: "Feb 11", title: "Easy section", summary: "Easy section, meeting 4." },
+      { date: "Feb 4", title: "Easy section", summary: "Easy section, meeting 3." },
       {
         date: "Jan 28",
         title: "Prefix sums",
@@ -199,6 +217,8 @@ export const recaps: readonly { semester: string; events: readonly Recap[] }[] =
         summary: "Easy section, meeting 2.",
         slides: { href: "/slides/spring-2026-easy-january-28.pdf", pages: 22, size: "0.9 MB" },
       },
+      { date: "Jan 21", title: "Easy section", summary: "Easy section, meeting 1." },
+      { date: "Jan 14", title: "Tabling", summary: "Tabling at the SDFC fields." },
     ],
   },
   {
@@ -206,14 +226,25 @@ export const recaps: readonly { semester: string; events: readonly Recap[] }[] =
     events: [
       { date: "Nov 20", title: "Dell Technologies mixer", summary: "Meet Dell interns and learn about open roles." },
       { date: "Nov 19", title: "Hash maps", summary: "Medium section, in partnership with Mathematics Tomorrow." },
+      { date: "Nov 5", title: "Easy section", summary: "Easy section meeting." },
+      { date: "Oct 29", title: "Medium section", summary: "Medium section, followed by a hard section." },
       { date: "Oct 25", title: "Code-A-Thon", summary: "A timed contest with easy and medium problems." },
+      { date: "Oct 22", title: "Easy section", summary: "Easy section meeting." },
+      { date: "Oct 8", title: "Medium section", summary: "Review of the mock interview solutions and best practices." },
       { date: "Oct 4", title: "Mock interviews", summary: "Online technical interviews with officers." },
+      { date: "Sep 24", title: "Heaps and priority queues", summary: "Medium section, meeting 2." },
       {
         date: "Sep 17",
         title: "Easy section",
         summary: "Easy section, meeting 2.",
         slides: { href: "/slides/fall-2025-easy-september-17.pdf", pages: 21, size: "1.4 MB" },
       },
+      { date: "Sep 17", title: "Hard section", summary: "Hard section led by Sarath, held with Easy section meeting 2." },
+      { date: "Sep 10", title: "Two pointers", summary: "Medium section, meeting 1." },
+      { date: "Sep 3", title: "Easy section", summary: "Easy section, meeting 1." },
+      { date: "Aug 27", title: "Introductory meeting", summary: "Club introduction for the fall semester." },
+      { date: "Aug 19", title: "Fulton Club Fair", summary: "Tabling at the Fulton club fair in Mullet Arena." },
+      { date: "Aug 17", title: "Club Crawl", summary: "Club Crawl in the Arizona Ballroom at the Memorial Union." },
     ],
   },
   {
