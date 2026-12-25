@@ -100,6 +100,11 @@ export const recaps: readonly { semester: string; events: readonly Recap[] }[] =
         slides: { href: "/slides/fall-2026-system-design-101-dec-2.pdf", pages: 38, size: "0.5 MB" },
       },
       {
+        date: "Nov 22",
+        title: "Code-A-Thon",
+        summary: "A coding competition on HackerRank with beginner and advanced tracks, held in PSF 173.",
+      },
+      {
         date: "Nov 18",
         title: "Pascal's triangle",
         summary: "Easy section, meeting 5.",
